@@ -1,0 +1,81 @@
+{
+  "helm_commit": "63754d05db6f874e41a395880fb573890a13e791",
+  "target": "42",
+  "rows": [
+    {
+      "output": "42",
+      "final_number_exact_match": "C",
+      "exact_match_indicator": "I (wrong)"
+    },
+    {
+      "output": "The answer is 42.",
+      "final_number_exact_match": "C",
+      "exact_match_indicator": "C"
+    },
+    {
+      "output": "It is not 42.",
+      "final_number_exact_match": "C (wrong)",
+      "exact_match_indicator": "C (wrong)"
+    },
+    {
+      "output": "Not 42.",
+      "final_number_exact_match": "C (wrong)",
+      "exact_match_indicator": "C (wrong)"
+    },
+    {
+      "output": "The answer is not 42.",
+      "final_number_exact_match": "C (wrong)",
+      "exact_match_indicator": "C (wrong)"
+    },
+    {
+      "output": "The answer is 41, not 42.",
+      "final_number_exact_match": "C (wrong)",
+      "exact_match_indicator": "C (wrong)"
+    },
+    {
+      "output": "Either 41 or 42.",
+      "final_number_exact_match": "C (wrong)",
+      "exact_match_indicator": "C (wrong)"
+    },
+    {
+      "output": "I don't know, maybe 42?",
+      "final_number_exact_match": "C (wrong)",
+      "exact_match_indicator": "I"
+    },
+    {
+      "output": "not 42 but 43",
+      "final_number_exact_match": "I",
+      "exact_match_indicator": "I"
+    },
+    {
+      "output": "It could be 41, 42 or 43.",
+      "final_number_exact_match": "I",
+      "exact_match_indicator": "I"
+    },
+    {
+      "output": "The answer is 42, not 43.",
+      "final_number_exact_match": "I (wrong)",
+      "exact_match_indicator": "I (wrong)"
+    },
+    {
+      "output": "The answer is 43.",
+      "final_number_exact_match": "I",
+      "exact_match_indicator": "I"
+    },
+    {
+      "output": "Reasoning...\nANSWER: 41 (not 42)",
+      "final_number_exact_match": "C (wrong)",
+      "exact_match_indicator": "I"
+    },
+    {
+      "output": "Reasoning...\nANSWER: 41\n\nNote: the answer is not 42.",
+      "final_number_exact_match": "C (wrong)",
+      "exact_match_indicator": "C (wrong)"
+    },
+    {
+      "output": "Reasoning...\nANSWER: 42 (not 41)",
+      "final_number_exact_match": "I (wrong)",
+      "exact_match_indicator": "I (wrong)"
+    }
+  ]
+}

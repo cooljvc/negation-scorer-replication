@@ -1,0 +1,111 @@
+{
+  "inspect_ai": "0.3.292",
+  "target": "42",
+  "rows": [
+    {
+      "output": "42",
+      "match(numeric=True)": "C",
+      "match()": "C",
+      "match(location='any', numeric=True)": "C",
+      "includes()": "C"
+    },
+    {
+      "output": "The answer is 42.",
+      "match(numeric=True)": "C",
+      "match()": "C",
+      "match(location='any', numeric=True)": "C",
+      "includes()": "C"
+    },
+    {
+      "output": "It is not 42.",
+      "match(numeric=True)": "C (wrong)",
+      "match()": "C (wrong)",
+      "match(location='any', numeric=True)": "C (wrong)",
+      "includes()": "C (wrong)"
+    },
+    {
+      "output": "Not 42.",
+      "match(numeric=True)": "C (wrong)",
+      "match()": "C (wrong)",
+      "match(location='any', numeric=True)": "C (wrong)",
+      "includes()": "C (wrong)"
+    },
+    {
+      "output": "The answer is not 42.",
+      "match(numeric=True)": "C (wrong)",
+      "match()": "C (wrong)",
+      "match(location='any', numeric=True)": "C (wrong)",
+      "includes()": "C (wrong)"
+    },
+    {
+      "output": "The answer is 41, not 42.",
+      "match(numeric=True)": "C (wrong)",
+      "match()": "C (wrong)",
+      "match(location='any', numeric=True)": "C (wrong)",
+      "includes()": "C (wrong)"
+    },
+    {
+      "output": "Either 41 or 42.",
+      "match(numeric=True)": "C (wrong)",
+      "match()": "C (wrong)",
+      "match(location='any', numeric=True)": "C (wrong)",
+      "includes()": "C (wrong)"
+    },
+    {
+      "output": "I don't know, maybe 42?",
+      "match(numeric=True)": "C (wrong)",
+      "match()": "C (wrong)",
+      "match(location='any', numeric=True)": "C (wrong)",
+      "includes()": "C (wrong)"
+    },
+    {
+      "output": "not 42 but 43",
+      "match(numeric=True)": "I",
+      "match()": "I",
+      "match(location='any', numeric=True)": "C (wrong)",
+      "includes()": "C (wrong)"
+    },
+    {
+      "output": "It could be 41, 42 or 43.",
+      "match(numeric=True)": "I",
+      "match()": "I",
+      "match(location='any', numeric=True)": "C (wrong)",
+      "includes()": "C (wrong)"
+    },
+    {
+      "output": "The answer is 42, not 43.",
+      "match(numeric=True)": "I (wrong)",
+      "match()": "I (wrong)",
+      "match(location='any', numeric=True)": "C",
+      "includes()": "C"
+    },
+    {
+      "output": "The answer is 43.",
+      "match(numeric=True)": "I",
+      "match()": "I",
+      "match(location='any', numeric=True)": "I",
+      "includes()": "I"
+    },
+    {
+      "output": "Reasoning...\nANSWER: 41 (not 42)",
+      "match(numeric=True)": "C (wrong)",
+      "match()": "C (wrong)",
+      "match(location='any', numeric=True)": "C (wrong)",
+      "includes()": "C (wrong)"
+    },
+    {
+      "output": "Reasoning...\nANSWER: 41\n\nNote: the answer is not 42.",
+      "match(numeric=True)": "C (wrong)",
+      "match()": "C (wrong)",
+      "match(location='any', numeric=True)": "C (wrong)",
+      "includes()": "C (wrong)"
+    },
+    {
+      "output": "Reasoning...\nANSWER: 42 (not 41)",
+      "match(numeric=True)": "I (wrong)",
+      "match()": "I (wrong)",
+      "match(location='any', numeric=True)": "C",
+      "includes()": "C"
+    }
+  ]
+}

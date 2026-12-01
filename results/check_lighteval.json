@@ -1,0 +1,66 @@
+{
+  "lighteval": "0.13.0",
+  "target": "42",
+  "rows": [
+    {
+      "output": "42",
+      "expr_gold_metric": "C"
+    },
+    {
+      "output": "The answer is 42.",
+      "expr_gold_metric": "C"
+    },
+    {
+      "output": "It is not 42.",
+      "expr_gold_metric": "C (wrong)"
+    },
+    {
+      "output": "Not 42.",
+      "expr_gold_metric": "C (wrong)"
+    },
+    {
+      "output": "The answer is not 42.",
+      "expr_gold_metric": "C (wrong)"
+    },
+    {
+      "output": "The answer is 41, not 42.",
+      "expr_gold_metric": "I"
+    },
+    {
+      "output": "Either 41 or 42.",
+      "expr_gold_metric": "C (wrong)"
+    },
+    {
+      "output": "I don't know, maybe 42?",
+      "expr_gold_metric": "C (wrong)"
+    },
+    {
+      "output": "not 42 but 43",
+      "expr_gold_metric": "I"
+    },
+    {
+      "output": "It could be 41, 42 or 43.",
+      "expr_gold_metric": "I"
+    },
+    {
+      "output": "The answer is 42, not 43.",
+      "expr_gold_metric": "C"
+    },
+    {
+      "output": "The answer is 43.",
+      "expr_gold_metric": "I"
+    },
+    {
+      "output": "Reasoning...\nANSWER: 41 (not 42)",
+      "expr_gold_metric": "I"
+    },
+    {
+      "output": "Reasoning...\nANSWER: 41\n\nNote: the answer is not 42.",
+      "expr_gold_metric": "I"
+    },
+    {
+      "output": "Reasoning...\nANSWER: 42 (not 41)",
+      "expr_gold_metric": "C"
+    }
+  ]
+}

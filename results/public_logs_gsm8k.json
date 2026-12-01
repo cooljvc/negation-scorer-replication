@@ -1,0 +1,86 @@
+{
+  "source": "huggingface.co/datasets/open-llm-leaderboard-old",
+  "results": [
+    {
+      "model": "meta-llama__Meta-Llama-3-8B-Instruct",
+      "file": "2024-04-19T09-19-13.454877/details_harness|gsm8k|5_2024-04-19T09-19-13.454877.parquet",
+      "n": 1319,
+      "no_gold_parsed": 0,
+      "outputs_with_stated_answer": 1200,
+      "false_credit": 0,
+      "false_miss": 1,
+      "outputs_with_not_number": 0
+    },
+    {
+      "model": "01-ai__Yi-34B-Chat",
+      "file": "2023-12-05T03-47-25.491369/details_harness|gsm8k|5_2023-12-05T03-47-25.491369.parquet",
+      "n": 1319,
+      "no_gold_parsed": 0,
+      "outputs_with_stated_answer": 501,
+      "false_credit": 0,
+      "false_miss": 0,
+      "outputs_with_not_number": 1
+    },
+    {
+      "model": "deepseek-ai__deepseek-llm-67b-chat",
+      "file": "2024-01-20T05-32-04.370506/details_harness|gsm8k|5_2024-01-20T05-32-04.370506.parquet",
+      "n": 1319,
+      "no_gold_parsed": 0,
+      "outputs_with_stated_answer": 1036,
+      "false_credit": 0,
+      "false_miss": 0,
+      "outputs_with_not_number": 0
+    },
+    {
+      "model": "meta-llama__Llama-2-7b-chat-hf",
+      "file": "2023-10-15T02-34-15.484281/details_harness|gsm8k|5_2023-10-15T02-34-15.484281.parquet",
+      "n": 1319,
+      "no_gold_parsed": 0,
+      "outputs_with_stated_answer": 425,
+      "false_credit": 0,
+      "false_miss": 0,
+      "outputs_with_not_number": 0
+    },
+    {
+      "model": "mistralai__Mistral-7B-Instruct-v0.2",
+      "file": "2023-12-12T03-37-50.599841/details_harness|gsm8k|5_2023-12-12T03-37-50.599841.parquet",
+      "n": 1319,
+      "no_gold_parsed": 0,
+      "outputs_with_stated_answer": 1094,
+      "false_credit": 0,
+      "false_miss": 0,
+      "outputs_with_not_number": 0
+    },
+    {
+      "model": "meta-llama__Llama-2-70b-chat-hf",
+      "file": "2023-10-17T05-07-42.486452/details_harness|gsm8k|5_2023-10-17T05-07-42.486452.parquet",
+      "n": 1319,
+      "no_gold_parsed": 0,
+      "outputs_with_stated_answer": 571,
+      "false_credit": 0,
+      "false_miss": 0,
+      "outputs_with_not_number": 0
+    },
+    {
+      "model": "HuggingFaceH4__zephyr-7b-beta",
+      "file": "2023-12-04T23-27-56.473641/details_harness|gsm8k|5_2023-12-04T23-27-56.473641.parquet",
+      "n": 1319,
+      "no_gold_parsed": 0,
+      "outputs_with_stated_answer": 760,
+      "false_credit": 0,
+      "false_miss": 0,
+      "outputs_with_not_number": 0
+    },
+    {
+      "model": "Qwen__Qwen-72B",
+      "file": "2023-12-05T02-10-37.267059/details_harness|gsm8k|5_2023-12-05T02-10-37.267059.parquet",
+      "n": 1319,
+      "no_gold_parsed": 0,
+      "outputs_with_stated_answer": 1248,
+      "false_credit": 0,
+      "false_miss": 0,
+      "outputs_with_not_number": 0
+    }
+  ],
+  "total_outputs": 10552
+}

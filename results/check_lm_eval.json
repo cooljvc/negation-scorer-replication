@@ -1,0 +1,81 @@
+{
+  "lm_eval": "0.4.13",
+  "target": "42",
+  "rows": [
+    {
+      "output": "42",
+      "flexible-extract": "C",
+      "strict-match": "I (wrong)"
+    },
+    {
+      "output": "The answer is 42.",
+      "flexible-extract": "C",
+      "strict-match": "I (wrong)"
+    },
+    {
+      "output": "It is not 42.",
+      "flexible-extract": "C (wrong)",
+      "strict-match": "I"
+    },
+    {
+      "output": "Not 42.",
+      "flexible-extract": "C (wrong)",
+      "strict-match": "I"
+    },
+    {
+      "output": "The answer is not 42.",
+      "flexible-extract": "C (wrong)",
+      "strict-match": "I"
+    },
+    {
+      "output": "The answer is 41, not 42.",
+      "flexible-extract": "C (wrong)",
+      "strict-match": "I"
+    },
+    {
+      "output": "Either 41 or 42.",
+      "flexible-extract": "C (wrong)",
+      "strict-match": "I"
+    },
+    {
+      "output": "I don't know, maybe 42?",
+      "flexible-extract": "C (wrong)",
+      "strict-match": "I"
+    },
+    {
+      "output": "not 42 but 43",
+      "flexible-extract": "I",
+      "strict-match": "I"
+    },
+    {
+      "output": "It could be 41, 42 or 43.",
+      "flexible-extract": "I",
+      "strict-match": "I"
+    },
+    {
+      "output": "The answer is 42, not 43.",
+      "flexible-extract": "I (wrong)",
+      "strict-match": "I (wrong)"
+    },
+    {
+      "output": "The answer is 43.",
+      "flexible-extract": "I",
+      "strict-match": "I"
+    },
+    {
+      "output": "Reasoning...\nANSWER: 41 (not 42)",
+      "flexible-extract": "C (wrong)",
+      "strict-match": "I"
+    },
+    {
+      "output": "Reasoning...\nANSWER: 41\n\nNote: the answer is not 42.",
+      "flexible-extract": "C (wrong)",
+      "strict-match": "I"
+    },
+    {
+      "output": "Reasoning...\nANSWER: 42 (not 41)",
+      "flexible-extract": "I (wrong)",
+      "strict-match": "I (wrong)"
+    }
+  ]
+}
